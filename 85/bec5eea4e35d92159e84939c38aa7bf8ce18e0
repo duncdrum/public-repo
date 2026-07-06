@@ -1,0 +1,19 @@
+cypress.config.js
+  s_5284a1188b349e::t_54e2d57e7c88f7 1,3-4,6,10-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "85bec5eea4e35d92159e84939c38aa7bf8ce18e0",
+  "prompts": {},
+  "sessions": {
+    "s_5284a1188b349e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b0d93d1f-c09b-4202-8168-130a42c8c3ad",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
