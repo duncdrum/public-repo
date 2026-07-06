@@ -1,0 +1,25 @@
+modules/publish-package.xq
+  s_5284a1188b349e::t_a8c630e986795e 13
+  s_5284a1188b349e::t_4a00bb263ee9ad 59-60,62-65,67-69
+  s_5284a1188b349e::t_0304be7804563d 61,66
+  s_5284a1188b349e::t_bac532b4731509 83-85
+  s_5284a1188b349e::t_e29cbe0df26161 97-103
+  s_5284a1188b349e::t_dce74361482970 109-111,115-116
+  s_5284a1188b349e::t_05c431206783d4 23-27,42-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "18f946908c68850657e725b8230d97dfc684e179",
+  "prompts": {},
+  "sessions": {
+    "s_5284a1188b349e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b0d93d1f-c09b-4202-8168-130a42c8c3ad",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
